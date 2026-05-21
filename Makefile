@@ -9,5 +9,8 @@ fix:
 fmt:
 	$(RUFF) format src/
 
-check-all:
-	$(RUFF) check src/ --select ALL
+check-fmt:
+	$(RUFF) format --check src/
+
+check-lint:
+	$(RUFF) check src/
