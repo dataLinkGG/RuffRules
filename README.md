@@ -1,6 +1,6 @@
 # Description
 
-This project intentionally violates all the rules of the configured linter (Ruff) to demonstrate warnings and errors as well as fixes for each rule.
+This project intentionally violates all the rules of the configured linter (Ruff), on pyproject.toml file, to demonstrate warnings and errors as well as fixes for each rule.
 
 # Setup
 
