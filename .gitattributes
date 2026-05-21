@@ -1,0 +1,6 @@
+# Normalize line endings to LF in the repo (WSL/Linux-friendly).
+* text=auto eol=lf
+
+*.py text eol=lf
+*.{toml,md,yml,yaml,json,sh} text eol=lf
+Makefile text eol=lf
