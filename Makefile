@@ -1,11 +1,13 @@
+RUFF = poetry run ruff
+
 lint:
-    ruff check src/
+	$(RUFF) check src/
 
 fix:
-    ruff check --fix src/
+	$(RUFF) check --fix src/
 
 fmt:
-    ruff format src/
+	$(RUFF) format src/
 
 check-all:
-    ruff check src/ --select ALL
+	$(RUFF) check src/ --select ALL
