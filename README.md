@@ -1,3 +1,7 @@
+# Description
+
+This project intentionally violates all the rules of the configured linter (Ruff) to demonstrate warnings and errors as well as fixes for each rule.
+
 # Setup
 
 ## Initialize WSL (Windows Subsystem for Linux)
