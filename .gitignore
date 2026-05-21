@@ -1,0 +1,26 @@
+# Poetry / local virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ruff (lint / format)
+.ruff_cache/
+
+# Secrets and local env overrides
+.env
+.env.*
+
+# OS noise (Windows, WSL, macOS)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE local state
+.idea/
+*.swp
+*~
