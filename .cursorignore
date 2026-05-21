@@ -1,0 +1,22 @@
+# Secrets and Configs
+.env*
+*.pem
+*.key
+certs/
+secrets/
+
+# Infrastructure & Cloud State
+.aws/
+.kube/
+terraform.tfstate*
+*.tfvars
+
+# Local Data & DBs
+*.db
+*.sqlite
+.redis/
+data/
+
+# CI/CD and Proprietary Logic (Optional)
+.github/
+.gitlab-ci.yml
