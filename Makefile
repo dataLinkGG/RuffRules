@@ -6,6 +6,9 @@ lint:
 fix:
 	$(RUFF) check --fix src/
 
+fix-unsafe:
+	$(RUFF) check --fix src/ --unsafe-fixes
+
 fmt:
 	$(RUFF) format src/
 
