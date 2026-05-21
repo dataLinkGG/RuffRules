@@ -1,6 +1,26 @@
 [tool.poetry]
 package-mode = false
 
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+# Enable Pyflakes (F) and Isort (I) rules
+select = [
+    "B",    # flake8-bugbear (bugs/design)
+    "I",    # isort (import sorting)
+    "F",    # pyflakes (errors)
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "S",    # flake8-bandit (security)
+    "UP",   # pyupgrade (modernize syntax)
+    "RUF",  # ruff-specific rules
+    "SIM",  # flake8-simplify (cleaner code)
+    "T20",  # flake8-print (forbids print statements in production)
+]
+fixable = ["ALL"]
+
 [project]
 name = "ruffrules"
 version = "0.1.0"
