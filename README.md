@@ -2,6 +2,13 @@
 
 This project intentionally violates all the rules of the configured linter (Ruff), on pyproject.toml file, to demonstrate warnings and errors as well as fixes for each rule.
 
+# Dependencies
+
+- Windows Subsystem for Linux (WSL)
+- Poetry (version 2.4.1)
+- Ruff (version 0.15.14) — installed via Poetry
+- Python 3.12.3
+
 # Setup
 
 ## Initialize WSL (Windows Subsystem for Linux)
