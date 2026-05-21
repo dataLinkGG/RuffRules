@@ -14,3 +14,6 @@ check-fmt:
 
 check-lint:
 	$(RUFF) check src/
+
+restore:
+	git restore src/
